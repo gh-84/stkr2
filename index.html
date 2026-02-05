@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кристина Толстикова — страховой агент</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .slogan {
+            font-style: italic;
+            opacity: 0.9;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-card h3 {
+            color: #667eea;
+            margin: 15px 0;
+        }
+        .contact-info {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            margin: 10px 5px;
+            transition: background 0.3s ease;
+        }
+        .btn:hover {
+            background: #764ba2;
+        }
+        form {
+            max-width: 500px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        form div {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: #764ba2;
+        }
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Кристина Толстикова</h1>
+            <p class="slogan">«Ваша безопасность — моя забота!»</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="services">
+            <div class="service-card">
+                <h3>Автострахование</h3>
+                <p>Защита вашего автомобиля от ДТП, угона и других рисков.</p>
+            </div>
+            <div class="service-card">
+                <h3>Страхование недвижимости</h3>
+                <p>Охрана вашего дома или квартиры от непредвиденных ситуаций.</p>
+            </div>
+            <div class="service-card">
+                <h3>Страхование жизни и здоровья</h3>
+                <p>Финансовая поддержка в сложных жизненных обстоятельствах.</p>
+            </div>
+            <div class="service-card">
+                <h3>Страхование путешествий</h3>
+                <p>Спокойствие в поездках по России и за границу.</p>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <p><strong>Телефон:</strong> 8 (933) 555-06-07</p>
+            <p><strong>Email:</strong> <a href="mailto:a.v.xo@mail.ru">a.v.xo@mail.ru</a></p>
+            <a href="https://t.me/WoodMist" class="btn" target="_blank">Написать в Telegram</a>
+            <a href="https://max.ru/u/f9LHodD0cOI-zpx94_z8yvTKNIxLSQ3Yq_IluXp5efOhu-CHcOVMsdYvtZg" class="btn" target="_blank">Перейти на Max</a>
+        </div>
+
+        <form>
+            <h2 style="text-align: center; margin-bottom: 20px;">Свяжитесь со мной</h2>
+            <div>
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Кристина Толстикова. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
